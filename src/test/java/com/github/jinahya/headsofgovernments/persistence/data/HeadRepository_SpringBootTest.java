@@ -36,7 +36,7 @@ class HeadRepository_SpringBootTest
             assertThat(heads).hasSize(285);
             assertThat(heads).isSortedAccordingTo(
                     java.util.Comparator.comparing((Head h) -> h.getOffice().getCountry())
-                                            .thenComparing(Head::getTermStart));
+                            .thenComparing(Head::getTermStart));
         }
     }
 
@@ -54,7 +54,7 @@ class HeadRepository_SpringBootTest
             assertThat(page.getContent()).hasSize(10);
             assertThat(page.getContent()).isSortedAccordingTo(
                     java.util.Comparator.comparing((Head h) -> h.getOffice().getCountry())
-                                            .thenComparing(Head::getTermStart));
+                            .thenComparing(Head::getTermStart));
             assertThat(page.getTotalElements()).isEqualTo(285L);
         }
     }
